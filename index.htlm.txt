@@ -1,0 +1,73 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>💖</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: linear-gradient(135deg, #ffe6f0, #fff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.box {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: pink;
+  border-radius: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Entre la date de votre rencontre 💖</h2>
+  <input type="text" id="date" placeholder="bientôt 3 ans inshaa'Allah..">
+  <br>
+  <button onclick="check()">Entrer</button>
+
+  <div id="message" style="display:none; margin-top:20px; font-family:cursive;">
+    💌 À l'homme de mes rêves...<br><br>
+    Joyeux anniversaire l’amour de ma vie.
+  </div>
+</div>
+
+<script>
+function check() {
+  let value = document.getElementById("date").value.trim();
+
+  if (value === "22/08/2023") {
+    document.querySelector(".box").innerHTML = `
+      <div style="font-family:cursive; text-align:center;">
+        💌 À l'homme de mes rêves...<br><br>
+        Joyeux anniversaire l’amour de ma vie.
+      </div>
+    `;
+  } else {
+    alert("Non... essaye encore 💔");
+  }
+}
+</script>
+
+</body>
+</html>
